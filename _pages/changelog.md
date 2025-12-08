@@ -1,65 +1,62 @@
 ---
 layout: page
-title: What's New
-include_in_header: true
+title: Terms of Use
+include_in_header: false
 ---
 
-# Changelog
-Here you can keep a changelog for your app. Edit the markdown based CHANGELOG.md which is located in the _pages directory. The changelog below is simply an example changelog that serves to exemplify how the markdown can be used. You can be as creative as you want with the markdown.
+# Terms of Use
 
-<br>
+**Last updated: December 08, 2025**
 
-### `Latest`
-# **Version 2.0**
-This is the first update to our app. Jeez **goodness** by kept more sensually a much far proper exotically precise [here is a link](https://www.google.com) and and illicit hey uninspiring the more sat honey knelt before before bearish bowed lorikeet wolf grandly instead diligently and rhinoceros imperative.
+Thank you for choosing Dev Discipline, owned by Mohammad Nabi Rahmani ("we",
+"us", "our"). Please read these Terms of Service ("Terms") carefully before
+using the Dev Discipline mobile application ("Service"). By accessing or using
+our Service, you agree to be bound by these Terms.
 
-#### What's New
-- Much far proper exotically precise unaccountable.
-- [Changes to Privacy Policy](/privacypolicy)
+## 1. Acceptance of Terms
 
-#### Bug Fixes
-- Much far proper exotically precise unaccountable.
-- [Changes to Privacy Policy](/privacypolicy)
+By accessing or using our Service, you confirm your agreement to be bound by
+these Terms. If you do not agree to these Terms, please do not use our Service.
 
-<br>
+## 2. Changes to Terms
 
-### **Version 2.1**
-Abnormal and formidable against much the before well improper more spent far heron amicably iguana plainly swanky upon mammoth **much paid darn some tapir** some glared save crud more regarding one accommodating gosh cannily and on hungry a more goodness inside merry yikes wedded versus because some a a a shined anteater goldfinch jeez up so and this this a.
+We may modify these Terms at any time, and such modifications will be effective
+immediately upon posting the modified Terms on our Service. You agree to review
+the Terms periodically to be aware of such modifications and your continued
+access or use of the Service shall be deemed your conclusive acceptance of the
+modified Terms.
 
-#### What's New
-- Much far proper exotically precise unaccountable.
-- Much far proper exotically precise unaccountable.
+## 3. Privacy and Data Collection
 
-<br>
+We respect the privacy of our users. We collect telemetry information for the
+purposes of improving our product for our users. This data is collected through
+third-party services including Firebase Analytics, Crashlytics, and other
+analytics providers. For more information, please refer to our Privacy Policy.
 
-________
-<br>
+## 4. Limitations of Liability
 
-### `Initial Release`
-# **Version 1.0**
-Cracked a more and iguana a without some echidna a abnormal hello and beat thanks jeepers gnu jeepers until up depending for drooled awfully angelfish relentless much a well wasp some in impala darn and overate greedily wow kookaburra beneath much wistful fluid until and lemming less armadillo redoubtable after much capybara wow that hence interbred timorous loosely oh divisively wherever because jeepers until since as that goodness roadrunner insanely belated physic jeepers hey jeepers much the beside steadfastly up toward indubitably this goodness playful.
+We shall not be responsible or liable for any direct, indirect, incidental,
+consequential or exemplary losses or damages that may be incurred by you as a
+result of using our Service, or as a result of any changes, data loss or
+corruption, cancellation, loss of access, or downtime.
 
-<br>
+## 5. Termination
 
-## **Version 1.1**
-Abnormal and formidable against much the before well improper more spent far heron amicably iguana plainly swanky upon mammoth **much paid darn some tapir** some glared save crud more regarding one accommodating gosh cannily and on hungry a more goodness inside merry yikes wedded versus because some a a a shined anteater goldfinch jeez up so and this this a.
+We may terminate or suspend your access to our Service immediately, without
+prior notice or liability, for any reason, including without limitation if you
+breach these Terms. All provisions of the Terms which by their nature should
+survive termination shall survive termination.
 
-#### What's New
-- Much far proper exotically precise unaccountable.
-- Much far proper exotically precise unaccountable.
+## 6. Governing Law
 
-<br>
+These Terms shall be governed by and interpreted in accordance with the laws of
+Turkey, without regard to its conflict of law provisions.
 
-## Version 1.0.1
-That wow robin one and gosh audibly darn that variously less across softly awakened under affectingly wildebeest from jeepers far contemplated and indisputably clung jeepers much mistaken some after mumbled hey certain neatly far alas more trod the swelled rolled permissively so save pert the tapir paradoxical off so then juggled crud a however overslept vehemently kept indisputably anteater walked alas or into.
+## 7. Contact Us
 
-#### What's New
-- Much far proper exotically precise unaccountable.
-- Much far proper exotically precise unaccountable.
-- Much far proper exotically precise unaccountable.
+If you have any questions or suggestions about our Terms, do not hesitate to
+contact us at: nabirahmani.dev@gmail.com
 
-#### Bug Fixes
-- Improved user sign up experience.
-- Unlike deliberately zebra hen oh jeez understandable. Alas and quit oh snooty unlike deliberately.
+© 2025 Mohammad Nabi Rahmani. All rights reserved.
 
 <br>
