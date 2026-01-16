@@ -52,9 +52,16 @@
                         </div>
                         <div class="downloadButtonsContainer">
                             {% if site.playstore_link %}
-                                <a class="playStoreLink" href="{{site.playstore_link}}"><img class="playStore" src="assets/playstore.png"></a>
+                                <a class="playStoreLink" href="{{ site.playstore_link }}"><img class="playStore" src="{{ 'assets/playstore.png' | relative_url }}" alt="Get it on Google Play"></a>
+                            {% else %}
+                                <img class="playStore storeBadgeDisabled" src="{{ 'assets/playstore.png' | relative_url }}" alt="Get it on Google Play (coming soon)">
                             {% endif %}
-                            <a class="appStoreLink" href="{{site.appstore_link}}"><img class="appStore" src="assets/appstore.png"></a>
+
+                            {% if site.appstore_link %}
+                                <a class="appStoreLink" href="{{ site.appstore_link }}"><img class="appStore" src="{{ 'assets/appstore.png' | relative_url }}" alt="Download on the App Store"></a>
+                            {% else %}
+                                <img class="appStore storeBadgeDisabled" src="{{ 'assets/appstore.png' | relative_url }}" alt="Download on the App Store (coming soon)">
+                            {% endif %}
                         </div>
                     </div>
                     {% include features.html %}
